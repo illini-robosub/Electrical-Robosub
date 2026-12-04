@@ -2487,6 +2487,16 @@
 		)
 		(uuid "027b6f09-9af7-4567-b60f-1685fb51b8ee")
 	)
+	(text "Jetson"
+		(exclude_from_sim no)
+		(at 35.306 155.956 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+			)
+		)
+		(uuid "08a0fcbb-2666-47d5-9728-b6261447dc20")
+	)
 	(text "Current_sense"
 		(exclude_from_sim no)
 		(at 21.082 54.864 0)
@@ -2496,16 +2506,6 @@
 			)
 		)
 		(uuid "0de73eb8-c155-43ca-8a7c-73d9ea72af6c")
-	)
-	(text "Jetson"
-		(exclude_from_sim no)
-		(at 141.986 46.736 0)
-		(effects
-			(font
-				(size 2.54 2.54)
-			)
-		)
-		(uuid "38ae149c-7cbf-48a3-9edd-064c8ca5bf75")
 	)
 	(text "Voltage_sense"
 		(exclude_from_sim no)
@@ -2610,12 +2610,6 @@
 		(uuid "22ea0adc-8365-43e9-8dac-cc4903624cc2")
 	)
 	(junction
-		(at 120.65 87.63)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "244385f3-839c-442e-9161-4ca3533d6a95")
-	)
-	(junction
 		(at 81.28 27.94)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2644,12 +2638,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a5e48d04-3d7c-4eb6-8529-84c6cfa22aaa")
-	)
-	(junction
-		(at 166.37 43.18)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d7946607-036a-4d9f-b2ad-76cdf9fd6f84")
 	)
 	(junction
 		(at 195.58 31.75)
@@ -2747,6 +2735,16 @@
 		)
 		(uuid "023c7500-153c-4f9d-b75f-14ee973d0e44")
 	)
+	(bus
+		(pts
+			(xy 13.97 196.85) (xy 59.69 196.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0630ef89-11d1-4d58-81d0-ce064ee00faa")
+	)
 	(wire
 		(pts
 			(xy 67.31 35.56) (xy 72.39 35.56)
@@ -2756,16 +2754,6 @@
 			(type default)
 		)
 		(uuid "09f6dc69-db9f-4945-9b7e-cba091f514a9")
-	)
-	(wire
-		(pts
-			(xy 135.89 66.04) (xy 139.7 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0a15d3d3-1805-4179-a883-03186a451b64")
 	)
 	(wire
 		(pts
@@ -2829,13 +2817,13 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 55.88) (xy 139.7 55.88)
+			(xy 29.21 175.26) (xy 33.02 175.26)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "21dad183-c173-4b71-b3d9-c6ceaeecbfbd")
+		(uuid "25d6e491-4a62-46db-8392-80e2ddf5576e")
 	)
 	(wire
 		(pts
@@ -2849,7 +2837,7 @@
 	)
 	(bus
 		(pts
-			(xy 138.43 43.18) (xy 166.37 43.18)
+			(xy 138.43 43.18) (xy 195.58 43.18)
 		)
 		(stroke
 			(width 0)
@@ -2916,6 +2904,26 @@
 			(type default)
 		)
 		(uuid "3589c6f5-d092-417d-8a59-448fa50a63cb")
+	)
+	(wire
+		(pts
+			(xy 29.21 180.34) (xy 33.02 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "39bfe916-8c91-4297-8d42-9138271b279d")
+	)
+	(bus
+		(pts
+			(xy 59.69 196.85) (xy 59.69 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "39c4e2d0-6e29-426d-94e7-881e0a658717")
 	)
 	(wire
 		(pts
@@ -3037,16 +3045,6 @@
 		)
 		(uuid "6ce68827-cae7-422c-b918-604d0f068826")
 	)
-	(bus
-		(pts
-			(xy 120.65 87.63) (xy 166.37 87.63)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "709ddf10-5cbc-41cb-a72b-782d62e3e10a")
-	)
 	(wire
 		(pts
 			(xy 95.25 73.66) (xy 99.06 73.66)
@@ -3109,6 +3107,16 @@
 	)
 	(wire
 		(pts
+			(xy 29.21 177.8) (xy 33.02 177.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "82727985-6a12-49e8-a527-b175621b1e3f")
+	)
+	(wire
+		(pts
 			(xy 77.47 54.61) (xy 81.28 54.61)
 		)
 		(stroke
@@ -3146,6 +3154,16 @@
 			(type default)
 		)
 		(uuid "8d609a84-c910-4f8b-8986-1c93fc06c2b2")
+	)
+	(wire
+		(pts
+			(xy 29.21 162.56) (xy 33.02 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "90d098ba-9bcf-4df8-a678-b74e37ddb4a0")
 	)
 	(wire
 		(pts
@@ -3187,16 +3205,6 @@
 		)
 		(uuid "9887e10b-0857-4f54-b590-5b53a030524b")
 	)
-	(wire
-		(pts
-			(xy 135.89 71.12) (xy 139.7 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "991f927f-2d9c-4bc3-9df1-eeae2f9a6459")
-	)
 	(bus
 		(pts
 			(xy 11.43 43.18) (xy 25.4 43.18)
@@ -3217,16 +3225,6 @@
 		)
 		(uuid "9d0b0d3d-e772-4aa2-bd86-4e6aa8e8dd7a")
 	)
-	(wire
-		(pts
-			(xy 135.89 53.34) (xy 139.7 53.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a021ace4-e79e-4205-b5f0-4c66b8419a00")
-	)
 	(bus
 		(pts
 			(xy 120.65 43.18) (xy 120.65 87.63)
@@ -3236,16 +3234,6 @@
 			(type default)
 		)
 		(uuid "a0e55552-3014-472f-ad7f-6f3631d7c8e1")
-	)
-	(bus
-		(pts
-			(xy 166.37 87.63) (xy 166.37 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a18363e8-f433-4f3d-9e59-b064c57f8791")
 	)
 	(bus
 		(pts
@@ -3306,16 +3294,6 @@
 			(type default)
 		)
 		(uuid "abbf766a-92ed-4863-839f-9915d85a59a4")
-	)
-	(bus
-		(pts
-			(xy 166.37 43.18) (xy 195.58 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ad01b5d7-a730-4f4d-b428-e748299316ec")
 	)
 	(wire
 		(pts
@@ -3416,16 +3394,6 @@
 			(type default)
 		)
 		(uuid "be5ae72e-74e5-46d5-b1bc-75778ad18960")
-	)
-	(wire
-		(pts
-			(xy 135.89 68.58) (xy 139.7 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "be794a5f-64c2-4af3-8b3d-ae86ac77d299")
 	)
 	(wire
 		(pts
@@ -3567,6 +3535,16 @@
 		)
 		(uuid "eb2e37ce-4780-4cbc-bafe-271a8b40e5ac")
 	)
+	(wire
+		(pts
+			(xy 29.21 165.1) (xy 33.02 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ef752aee-e718-4d8f-9be9-8c7459345183")
+	)
 	(bus
 		(pts
 			(xy 195.58 11.43) (xy 195.58 26.67)
@@ -3646,16 +3624,6 @@
 			(type default)
 		)
 		(uuid "ffda64eb-eec2-47c6-a68e-3617d136459b")
-	)
-	(label "CUBE_TX"
-		(at 135.89 66.04 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "0153d6bf-361c-47c5-9b15-723fe2ab2e47")
 	)
 	(label "PWM_5"
 		(at 95.25 68.58 180)
@@ -3747,6 +3715,16 @@
 		)
 		(uuid "777f814b-6e74-4ed2-aebf-8bc3aa6510e9")
 	)
+	(label "CUBE_RX"
+		(at 29.21 177.8 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "7cb4caee-536b-4fb7-b6a6-647c83615259")
+	)
 	(label "PWM_5"
 		(at 184.15 17.78 0)
 		(effects
@@ -3787,16 +3765,6 @@
 		)
 		(uuid "e93589ec-3813-4d9c-9399-47d0a2a55f3b")
 	)
-	(label "CUBE_RX"
-		(at 135.89 68.58 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "f0f467bf-c1e1-4159-8220-218649bfb020")
-	)
 	(label "PWM_3"
 		(at 129.54 19.05 0)
 		(effects
@@ -3816,6 +3784,16 @@
 			(justify right bottom)
 		)
 		(uuid "f7217c46-e78f-491b-b983-b5b098595033")
+	)
+	(label "CUBE_TX"
+		(at 29.21 175.26 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "fe2c014e-d63a-4d6b-93bf-d5ee2fb199d6")
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x02_Pin")
@@ -4303,85 +4281,6 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 135.89 55.88 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "17fe977a-f73a-444d-a828-e01e31100bfd")
-		(property "Reference" "#PWR037"
-			(at 129.54 55.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 132.08 55.8799 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 135.89 55.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 135.89 55.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 135.89 55.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "0f5554f8-6748-470d-986e-5e269dde970f")
-		)
-		(instances
-			(project "power"
-				(path "/8b3b2f88-c2f6-4e39-be5b-1ebcef47c86a"
-					(reference "#PWR037")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
 		(at 209.55 20.32 270)
 		(unit 1)
 		(body_style 1)
@@ -4654,6 +4553,91 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector_Generic:Conn_01x03")
+		(at 38.1 177.8 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "30e10021-57b4-4944-b689-31ce1deba441")
+		(property "Reference" "J25"
+			(at 40.64 176.5299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "J_OrangeCube"
+			(at 40.64 179.0699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 38.1 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 38.1 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 38.1 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "46d18668-9938-45a5-acf3-fc0898381b31")
+		)
+		(pin "3"
+			(uuid "08105c4d-e619-44e5-bb67-a38328aeb7b0")
+		)
+		(pin "2"
+			(uuid "605b1e96-caae-43dd-97f7-0a3a53db5797")
+		)
+		(instances
+			(project "power"
+				(path "/8b3b2f88-c2f6-4e39-be5b-1ebcef47c86a"
+					(reference "J25")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:VDD")
 		(at 16.51 20.32 0)
 		(unit 1)
@@ -4726,85 +4710,6 @@
 			(project "power"
 				(path "/8b3b2f88-c2f6-4e39-be5b-1ebcef47c86a"
 					(reference "#PWR014")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 135.89 71.12 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "33fc1aa5-87e1-4d37-9bf1-a7f0944e1b9d")
-		(property "Reference" "#PWR039"
-			(at 129.54 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 132.08 71.1199 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 135.89 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 135.89 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 135.89 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "33866ca4-b2e8-4b00-a50b-139682a9f617")
-		)
-		(instances
-			(project "power"
-				(path "/8b3b2f88-c2f6-4e39-be5b-1ebcef47c86a"
-					(reference "#PWR039")
 					(unit 1)
 				)
 			)
@@ -5133,6 +5038,85 @@
 	)
 	(symbol
 		(lib_id "power:GND")
+		(at 29.21 180.34 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "43e6247a-7651-44bf-920e-29eb496683c5")
+		(property "Reference" "#PWR039"
+			(at 22.86 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 25.4 180.3399 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 29.21 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 29.21 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 29.21 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "62730ac4-0ad3-4876-9b06-a8dbb8313d04")
+		)
+		(instances
+			(project "power"
+				(path "/8b3b2f88-c2f6-4e39-be5b-1ebcef47c86a"
+					(reference "#PWR039")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
 		(at 95.25 83.82 270)
 		(unit 1)
 		(body_style 1)
@@ -5367,91 +5351,6 @@
 			(project "power"
 				(path "/8b3b2f88-c2f6-4e39-be5b-1ebcef47c86a"
 					(reference "J12")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector_Generic:Conn_01x03")
-		(at 144.78 68.58 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "516ffa3e-c1aa-401a-825d-bf24f21860b1")
-		(property "Reference" "J25"
-			(at 147.32 67.3099 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "J_OrangeCube"
-			(at 147.32 69.8499 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 144.78 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 144.78 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 144.78 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "aee94198-4f5c-4540-b051-56e5a585181d")
-		)
-		(pin "3"
-			(uuid "3b94b1a5-fe34-46c3-8f89-d975a5f101c1")
-		)
-		(pin "2"
-			(uuid "617f5119-3e74-43d7-aebe-60c1fc19b21f")
-		)
-		(instances
-			(project "power"
-				(path "/8b3b2f88-c2f6-4e39-be5b-1ebcef47c86a"
-					(reference "J25")
 					(unit 1)
 				)
 			)
@@ -6956,8 +6855,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x02")
-		(at 144.78 53.34 0)
+		(lib_id "power:GND")
+		(at 29.21 165.1 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6966,31 +6865,31 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "9d117e8e-366c-4f77-b65d-5bded195da5a")
-		(property "Reference" "J24"
-			(at 147.32 53.3399 0)
+		(uuid "9e2ef2ae-10ec-44dc-8f92-cdbec7357bea")
+		(property "Reference" "#PWR037"
+			(at 22.86 165.1 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "Jetson PWR"
-			(at 147.32 55.8799 0)
+		(property "Value" "GND"
+			(at 25.4 165.0999 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Footprint" ""
-			(at 144.78 53.34 0)
+			(at 29.21 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7001,7 +6900,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 144.78 53.34 0)
+			(at 29.21 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7011,8 +6910,8 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 144.78 53.34 0)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 29.21 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7023,15 +6922,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "9be25665-476b-4729-b033-1866576a3516")
-		)
-		(pin "2"
-			(uuid "ac8e7878-c6c9-4d36-a209-49b98e69826a")
+			(uuid "1740144f-9cd1-4e39-888a-ba86f440a50d")
 		)
 		(instances
 			(project "power"
 				(path "/8b3b2f88-c2f6-4e39-be5b-1ebcef47c86a"
-					(reference "J24")
+					(reference "#PWR037")
 					(unit 1)
 				)
 			)
@@ -7923,6 +7819,85 @@
 		)
 	)
 	(symbol
+		(lib_id "power:VDD")
+		(at 29.21 162.56 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c8d637b9-e9b8-49c9-858e-ab6ac384b822")
+		(property "Reference" "#PWR038"
+			(at 33.02 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VBAT"
+			(at 25.4 162.5599 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 29.21 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 29.21 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VDD\""
+			(at 29.21 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a174b887-3b88-4dac-95d2-420f52ba500b")
+		)
+		(instances
+			(project "power"
+				(path "/8b3b2f88-c2f6-4e39-be5b-1ebcef47c86a"
+					(reference "#PWR038")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector_Generic:Conn_01x03")
 		(at 38.1 81.28 0)
 		(unit 1)
@@ -8002,6 +7977,88 @@
 			(project "power"
 				(path "/8b3b2f88-c2f6-4e39-be5b-1ebcef47c86a"
 					(reference "J18")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x02")
+		(at 38.1 162.56 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d36d30db-191c-4472-969a-68a1edc4447d")
+		(property "Reference" "J24"
+			(at 40.64 162.5599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Jetson PWR"
+			(at 40.64 165.0999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 38.1 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 38.1 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 38.1 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "37dc9f0b-921c-4262-b2d9-c551d73b02f7")
+		)
+		(pin "2"
+			(uuid "07e14c97-814c-4cbf-a300-08facef5065c")
+		)
+		(instances
+			(project "power"
+				(path "/8b3b2f88-c2f6-4e39-be5b-1ebcef47c86a"
+					(reference "J24")
 					(unit 1)
 				)
 			)
@@ -8483,85 +8540,6 @@
 			(project "power"
 				(path "/8b3b2f88-c2f6-4e39-be5b-1ebcef47c86a"
 					(reference "#PWR08")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:VDD")
-		(at 135.89 53.34 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "e74921e4-a475-40ae-a7d2-073f0443f14f")
-		(property "Reference" "#PWR038"
-			(at 139.7 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "VBAT"
-			(at 132.08 53.3399 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 135.89 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 135.89 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"VDD\""
-			(at 135.89 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c0e55c13-83db-471e-85b4-ff4b9297e0e8")
-		)
-		(instances
-			(project "power"
-				(path "/8b3b2f88-c2f6-4e39-be5b-1ebcef47c86a"
-					(reference "#PWR038")
 					(unit 1)
 				)
 			)
